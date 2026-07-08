@@ -1,0 +1,30 @@
+# Local Python desktop runtime
+.venv-desktop/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Desktop build output
+build/
+dist/
+*.spec
+
+# Local app/user config
+.xiaoxiao/
+*.log
+*.tmp
+
+# Release artifacts generated locally
+release/*.zip
+release/*.exe
+release/*.msi
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

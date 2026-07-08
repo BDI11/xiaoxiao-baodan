@@ -1,0 +1,30 @@
+{
+  "name": "xiaoxiao-baodan",
+  "version": "0.1.0+codex.20260707171035",
+  "description": "Xiao Xiao Baodan local plugin entry and desktop workbench.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "\u5c0f\u5c0f\u7206\u5355",
+    "shortDescription": "\u6253\u5f00\u5c0f\u5c0f\u7206\u5355\u672c\u5730\u63d2\u4ef6\u5165\u53e3\u3002",
+    "longDescription": "Xiao Xiao Baodan is a local plugin workbench for inspecting installed local capabilities, scanning plugin sources, creating user-owned feature modules, and clearly separating official cache, review-required sources, and packageable local content. It does not copy official cached plugins or bypass accounts, paid features, or third-party authentication.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "composerIcon": "./assets/xiaoxiao-baodan-logo-transparent.png",
+    "logo": "./assets/xiaoxiao-baodan-logo-transparent.png",
+    "brandColor": "#256D5A",
+    "capabilities": [
+      "local-plugin-entry",
+      "local-plugin-inventory",
+      "desktop-workbench",
+      "safe-plugin-packaging"
+    ],
+    "defaultPrompt": [
+      "\u6253\u5f00\u5c0f\u5c0f\u7206\u5355\uff0c\u67e5\u770b\u672c\u5730\u63d2\u4ef6\u548c\u529f\u80fd\u6a21\u5757\u3002",
+      "\u626b\u63cf\u6211\u5f53\u524d\u53ef\u7528\u7684\u672c\u5730\u63d2\u4ef6\u80fd\u529b\u3002",
+      "\u5e2e\u6211\u521b\u5efa\u4e00\u4e2a\u65b0\u7684\u5c0f\u5c0f\u7206\u5355\u529f\u80fd\u6a21\u5757\u3002"
+    ]
+  }
+}
